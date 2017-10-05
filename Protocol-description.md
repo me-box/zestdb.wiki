@@ -10,7 +10,7 @@
 | number  | length | pad | value | ... | 
 | :--: | :--: |  :--: | :--: | :--: | 
 | 4 | 16 (network order) | 4 | bytes | ... |
-#### Optkonal message payload
+#### Optional message payload
 | payload |
 | :-- |
 | bytes (optional) |
