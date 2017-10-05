@@ -10,15 +10,15 @@ All values are specified in bits unless specified.
 * tlk = token length in bytes
 * oc = number of options present
 
-#### Optional token
+#### token (optional)
 | token |
 | :--: |
-| bytes (optional) |
-#### Options (repeating)
+| bytes |
+#### options (repeating)
 | number  | length | pad | value | ... | 
 | :--: | :--: |  :--: | :--: | :--: | 
 | 4 | 16 (network order) | 4 | bytes | ... |
-#### Optional message payload
+#### message payload (optional)
 | payload |
-| :-- |
-| bytes (optional) |
+| :--: |
+| bytes |
